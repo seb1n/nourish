@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "NourishQuest",
+    "slug": "nourishquest",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "nourishquest",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2D8C4E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nourishquest.app",
+      "usesAppleSignIn": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "NourishQuest needs camera access to scan your ingredients",
+        "NSPhotoLibraryUsageDescription": "NourishQuest needs photo library access to pick ingredient photos"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2D8C4E",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      },
+      "package": "com.nourishquest.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "NourishQuest needs camera access to scan your ingredients"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "NourishQuest needs photo library access to pick ingredient photos"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#2D8C4E"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      },
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
